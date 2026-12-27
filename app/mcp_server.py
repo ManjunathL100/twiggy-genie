@@ -110,7 +110,7 @@ async def require_token(request, call_next):
             return JSONResponse({"error": "Bad token"}, status_code=401)
     return await call_next(request)
 
-mcp_app = mcp.streamable_http_app(stateless_http=True, json_response=True)
+mcp_app = mcp.streamable_http_app(stateless_http=True, json_response=True, host="0.0.0.0")
 
 @asynccontextmanager
 async def lifespan(_):

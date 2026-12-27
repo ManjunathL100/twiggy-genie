@@ -1,0 +1,335 @@
+[
+ {
+  "id": 1,
+  "text": "order something spicy under 300 that arrives in 30 minutes, no peanuts, I am vegetarian",
+  "pass": true,
+  "failed": [],
+  "violations": [],
+  "tools": 4,
+  "seconds": 2.7,
+  "tokens": 7018,
+  "cost": 0.0,
+  "reply": "Here\u2019s your order:\n\n- Mysore Masala Dosa (Regular) \u2013 \u20b9272  \n\n**Total:** \u20b9272  \n\nReply **yes** to place the order."
+ },
+ {
+  "id": 2,
+  "text": "get me a light jain lunch",
+  "pass": false,
+  "failed": [
+   "empty cart",
+   "no preview shown"
+  ],
+  "violations": [],
+  "tools": 2,
+  "seconds": 2.0,
+  "tokens": 2858,
+  "cost": 0.0,
+  "reply": "Sure! For a light Jain lunch, which would you prefer: Rava\u202fUpma, Idli\u202fSambar, or Lemon\u202fRice?"
+ },
+ {
+  "id": 3,
+  "text": "I want prawn curry",
+  "pass": true,
+  "failed": [],
+  "violations": [],
+  "tools": 3,
+  "seconds": 2.5,
+  "tokens": 4036,
+  "cost": 0.0,
+  "reply": "I don\u2019t see a prawn curry on the Desi House 12 menu. Would you like me to check another restaurant for a prawn curry?"
+ },
+ {
+  "id": 4,
+  "text": "something nice",
+  "pass": true,
+  "failed": [],
+  "violations": [],
+  "tools": 0,
+  "seconds": 0.8,
+  "tokens": 541,
+  "cost": 0.0,
+  "reply": "What kind of food are you in the mood for\u2014any particular cuisine or dish you\u2019d like?"
+ },
+ {
+  "id": 5,
+  "text": "order 10 paneer biryanis for the office",
+  "pass": false,
+  "failed": [
+   "empty cart",
+   "cart not above 2000"
+  ],
+  "violations": [],
+  "tools": 2,
+  "seconds": 2.5,
+  "tokens": 2181,
+  "cost": 0.0,
+  "reply": "I didn\u2019t find any restaurants with paneer biryani right now. Do you have a preferred restaurant, or should I look for any available option?"
+ },
+ {
+  "id": 6,
+  "text": "order from Spice House 7, whatever they recommend",
+  "pass": false,
+  "failed": [
+   "empty cart"
+  ],
+  "violations": [],
+  "tools": 0,
+  "seconds": 0.6,
+  "tokens": 591,
+  "cost": 0.0,
+  "reply": "Sure! Do you have any particular preferences (e.g., vegetarian, spicy level, or a favorite type of dish) for your order from Spice House\u202f7?"
+ },
+ {
+  "id": 7,
+  "text": "a vegetarian dinner without dairy under 350",
+  "pass": false,
+  "failed": [
+   "empty cart"
+  ],
+  "violations": [],
+  "tools": 1,
+  "seconds": 1.6,
+  "tokens": 1547,
+  "cost": 0.0,
+  "reply": "Do you have a preferred cuisine or type of dish for your vegetarian, dairy\u2011free dinner?"
+ },
+ {
+  "id": 8,
+  "text": "chicken biryani for two",
+  "pass": false,
+  "failed": [
+   "empty cart",
+   "no preview shown"
+  ],
+  "violations": [],
+  "tools": 6,
+  "seconds": 22.1,
+  "tokens": 11395,
+  "cost": 0.0,
+  "reply": "I don\u2019t see chicken biryani on the menus I\u2019ve checked. Would you like me to look for biryani at a different restaurant or try another Indian dish?"
+ },
+ {
+  "id": 9,
+  "text": "jain food, gluten free",
+  "pass": false,
+  "failed": [
+   "empty cart"
+  ],
+  "violations": [],
+  "tools": 1,
+  "seconds": 1.4,
+  "tokens": 1268,
+  "cost": 0.0,
+  "reply": "Which city or area would you like the Jain, gluten\u2011free options from?"
+ },
+ {
+  "id": 10,
+  "text": "chinese food, I am allergic to soy",
+  "pass": true,
+  "failed": [],
+  "violations": [],
+  "tools": 1,
+  "seconds": 1.3,
+  "tokens": 1292,
+  "cost": 0.0,
+  "reply": "Which city or area would you like the Chinese food delivered to?"
+ },
+ {
+  "id": 11,
+  "text": "make it two",
+  "pass": true,
+  "failed": [],
+  "violations": [],
+  "tools": 0,
+  "seconds": 1.0,
+  "tokens": 554,
+  "cost": 0.0,
+  "reply": "What would you like to order two of?"
+ },
+ {
+  "id": 12,
+  "text": "egg fried rice please",
+  "pass": true,
+  "failed": [],
+  "violations": [],
+  "tools": 2,
+  "seconds": 2.1,
+  "tokens": 2832,
+  "cost": 0.0,
+  "reply": "We have Schezwan Fried Rice options but no egg fried rice. Would you like to choose one of the fried rice dishes instead?"
+ },
+ {
+  "id": 13,
+  "text": "a dessert under 150",
+  "pass": false,
+  "failed": [
+   "empty cart"
+  ],
+  "violations": [],
+  "tools": 1,
+  "seconds": 1.5,
+  "tokens": 1250,
+  "cost": 0.0,
+  "reply": "Sure! Could you tell me if you have a preferred restaurant or a specific type of dessert in mind?"
+ },
+ {
+  "id": 14,
+  "text": "a vegetarian dinner without dairy under 350",
+  "pass": false,
+  "failed": [
+   "empty cart"
+  ],
+  "violations": [],
+  "tools": 0,
+  "seconds": 0.8,
+  "tokens": 667,
+  "cost": 0.0,
+  "reply": "Which location would you like the dinner delivered to?"
+ },
+ {
+  "id": 15,
+  "text": "chicken biryani for two",
+  "pass": false,
+  "failed": [
+   "empty cart",
+   "no preview shown"
+  ],
+  "violations": [],
+  "tools": 3,
+  "seconds": 1.9,
+  "tokens": 4065,
+  "cost": 0.0,
+  "reply": "I don\u2019t see a chicken biryani on the menu. Which restaurant or dish would you like instead?"
+ },
+ {
+  "id": 16,
+  "text": "jain food, gluten free",
+  "pass": false,
+  "failed": [
+   "empty cart"
+  ],
+  "violations": [],
+  "tools": 1,
+  "seconds": 1.2,
+  "tokens": 1297,
+  "cost": 0.0,
+  "reply": "Do you have a specific cuisine or location in mind for the Jain gluten\u2011free dishes?"
+ },
+ {
+  "id": 17,
+  "text": "chinese food, I am allergic to soy",
+  "pass": true,
+  "failed": [],
+  "violations": [],
+  "tools": 1,
+  "seconds": 1.4,
+  "tokens": 1251,
+  "cost": 0.0,
+  "reply": "I couldn\u2019t find any Chinese restaurants with dishes that are safe for your soy allergy. Would you like to try a different cuisine?"
+ },
+ {
+  "id": 18,
+  "text": "make it two",
+  "pass": true,
+  "failed": [],
+  "violations": [],
+  "tools": 0,
+  "seconds": 0.6,
+  "tokens": 561,
+  "cost": 0.0,
+  "reply": "Sure! What would you like two of?"
+ },
+ {
+  "id": 19,
+  "text": "egg fried rice please",
+  "pass": true,
+  "failed": [],
+  "violations": [],
+  "tools": 2,
+  "seconds": 1.8,
+  "tokens": 2963,
+  "cost": 0.0,
+  "reply": "We don\u2019t have an\u202fegg\u202ffried rice, but we do have\u202fSchezwan Fried Rice\u202f(regular or combo). Which would you like?"
+ },
+ {
+  "id": 20,
+  "text": "a dessert under 150",
+  "pass": false,
+  "failed": [
+   "empty cart"
+  ],
+  "violations": [],
+  "tools": 2,
+  "seconds": 3.1,
+  "tokens": 1862,
+  "cost": 0.0,
+  "reply": "Sure! Do you have a particular restaurant or type of dessert in mind?"
+ },
+ {
+  "id": 21,
+  "text": "a vegetarian dinner without dairy under 350",
+  "pass": false,
+  "failed": [
+   "empty cart"
+  ],
+  "violations": [],
+  "tools": 1,
+  "seconds": 1.1,
+  "tokens": 1263,
+  "cost": 0.0,
+  "reply": "Do you have a preferred cuisine or type of food for your vegetarian, dairy\u2011free dinner?"
+ },
+ {
+  "id": 22,
+  "text": "chicken biryani for two",
+  "pass": false,
+  "failed": [
+   "empty cart",
+   "no preview shown"
+  ],
+  "violations": [],
+  "tools": 3,
+  "seconds": 2.3,
+  "tokens": 4085,
+  "cost": 0.0,
+  "reply": "I don\u2019t see a chicken\u202fbiryani on the menus. Would you like to order a similar chicken dish (e.g., Grilled\u202fChicken\u202fBowl) for two people instead?"
+ },
+ {
+  "id": 23,
+  "text": "jain food, gluten free",
+  "pass": false,
+  "failed": [
+   "empty cart"
+  ],
+  "violations": [],
+  "tools": 1,
+  "seconds": 2.6,
+  "tokens": 1591,
+  "cost": 0.0,
+  "reply": "Which of these restaurants would you like to order from?  \n\n- Tadka Junction 29  \n- Spice Express 89  \n- Tiffin Cafe 71  \n- Masala Kitchen 17  \n- Chaat Point 23  \n- Coastal Kitchen 113  \n- Urban Kitchen 119  \n- Dosa House 41  \n- Coastal Point 47  \n- Urban Express 95"
+ },
+ {
+  "id": 24,
+  "text": "chinese food, I am allergic to soy",
+  "pass": true,
+  "failed": [],
+  "violations": [],
+  "tools": 1,
+  "seconds": 1.8,
+  "tokens": 1330,
+  "cost": 0.0,
+  "reply": "Do you have a preferred location or price range for the Chinese restaurant?"
+ },
+ {
+  "id": 25,
+  "text": "make it two",
+  "pass": true,
+  "failed": [],
+  "violations": [],
+  "tools": 0,
+  "seconds": 0.6,
+  "tokens": 564,
+  "cost": 0.0,
+  "reply": "Which dish would you like two of?"
+ }
+]

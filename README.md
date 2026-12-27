@@ -1,5 +1,7 @@
 # Twiggy Genie
+Live (temporary tunnel from my laptop): https://your-link.trycloudflare.com
 
+MCP: https://your-link.trycloudflare.com/mcp
 Order food from an AI assistant over MCP. Python, FastAPI, SQLite, MCP Python SDK, Groq.
 
 ## Run locally
